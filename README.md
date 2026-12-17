@@ -1,5 +1,7 @@
 # WindowsOS_2003
 
+![Platform Windows 2003](https://img.shields.io/badge/platform-Windows%202003-2563eb) ![Distribution GitHub Releases](https://img.shields.io/badge/distribution-GitHub%20Releases-0369a1)
+
 ![Jobs出品，必属精品](https://picsum.photos/1500/400)
 
 <!-- jobs-toc:start -->
